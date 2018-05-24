@@ -21,7 +21,7 @@ The following programs are available:
 
 `BLASTN  -> Nucleotide query vs Nucleotide database -> BLAST`
 
-`TBLASTN -> Protein query vs Nucleotide database -> BLAST``
+`TBLASTN -> Protein query vs Nucleotide database -> BLAST`
 
 Your options will be presented in a drop down.
 
