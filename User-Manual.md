@@ -14,9 +14,13 @@ Your choices are
 Once you have selected a query type, you will be presented with what type search you will perform. This will depend on whether the database you are going to search against is a _Protein_ database or a _Nucleotide_ database.
 
 The following programs are available:
+
 `BLASTX  -> Nucleotide query vs Protein database -> Diamond`
+
 `BLASTP  -> Protein query vs Protein database -> Diamond`
+
 `BLASTN  -> Nucleotide query vs Nucleotide database -> BLAST`
+
 `TBLASTN -> Protein query vs Nucleotide database -> BLAST``
 
 Your options will be presented in a drop down.
