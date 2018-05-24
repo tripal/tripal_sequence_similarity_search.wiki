@@ -2,7 +2,7 @@ Welcome to Tripal Sequence Similarity Search (formerly known as Tripal Diamond)
 
 The main page for submitting a Diamond or BLAST job will look similar to this:
 
-![TSeq Submit Page](https://screenshots.firefox.com/qP1Q7pgePKb00H2W/treegenesdb.org)
+![TSeq Submit Page](http://midspin.net/Public/Screenshots/TSeqFull.png)
 
 ### Query Type Selection
 Your first step is to choose which type of query you will be running. This will expand further options.
