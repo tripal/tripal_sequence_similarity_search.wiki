@@ -1,0 +1,1 @@
+Welcome to Tripal Sequence Similarity Search (formerly known as Tripal Diamond)
