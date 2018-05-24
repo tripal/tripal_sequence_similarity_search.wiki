@@ -2,7 +2,7 @@ Welcome to Tripal Sequence Similarity Search (formerly known as Tripal Diamond)
 
 The main page for submitting a Diamond or BLAST job will look similar to this:
 
-IMAGE
+
 
 ### Query Type Selection
 Your first step is to choose which type of query you will be running. This will expand further options.
