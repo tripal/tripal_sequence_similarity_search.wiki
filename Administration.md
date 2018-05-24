@@ -14,7 +14,7 @@ Current supported versions of each are as follows:
 
 ### Installation ###
 
-Once you have **Tripal** and **Tripal Remote Job** installed, and have at least one remote machine created in Tripal Remote Job, you may install and enable this module.
+Once you have **Tripal** and **Tripal Remote Job** installed, and have [at least one remote machine](https://github.com/Ferrisx4/tripal_remote_job/wiki/Tripal-Remote-Job:-Getting-Started) created in Tripal Remote Job, you may install and enable this module.
 
 1. Clone the repository into your modules folder
 2. Either enable the module in your site's 'admin/modules' page or by issuing the drush command `drush pm-enable tripal_diamond`
