@@ -12,6 +12,16 @@ Current supported versions of each are as follows:
 * [Diamond](https://github.com/bbuchfink/diamond) - 0.9.9
 * [NCBI BLAST+](ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/) - 2.7.1
 
+The following programs are available:
+
+`BLASTX  -> Nucleotide query vs Protein database -> Diamond`
+
+`BLASTP  -> Protein query vs Protein database -> Diamond`
+
+`BLASTN  -> Nucleotide query vs Nucleotide database -> BLAST`
+
+`TBLASTN -> Protein query vs Nucleotide database -> BLAST`
+
 ### Installation ###
 
 Once you have **Tripal** and **Tripal Remote Job** installed, and have [at least one remote machine](https://github.com/Ferrisx4/tripal_remote_job/wiki/Tripal-Remote-Job:-Getting-Started) created in Tripal Remote Job, you may install and enable this module.
